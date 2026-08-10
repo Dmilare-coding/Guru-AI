@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chemistry — Guru</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="27" r="13" style="fill:#0e1424;stroke:var(--cyan);stroke-width:2"/>
+        <circle cx="19" cy="26" r="1.8" style="fill:var(--cyan)"/>
+        <circle cx="29" cy="26" r="1.8" style="fill:var(--cyan)"/>
+        <path d="M15 20 L24 14 L33 20 L24 24 Z" style="fill:var(--cyan)"/>
+        <rect x="23" y="21" width="2" height="7" style="fill:var(--cyan)"/>
+      </svg>
+      <span>
+        <span class="brand-word" style="display:block;">guru</span>
+        <span class="brand-tag">AI Science Tutor</span>
+      </span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="subjects.html" class="active">Subjects</a>
+      <a href="chat.html">Ask Guru</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <div class="guest-actions" style="display:flex;align-items:center;gap:14px;">
+        <a href="login.html" class="btn btn-ghost">Log in</a>
+        <a href="signup.html" class="btn btn-primary">Sign up free</a>
+      </div>
+      <div class="user-pill">
+        <div class="user-pill-avatar">G</div>
+        <div class="user-pill-info">
+          <div class="user-pill-name">Guest</div>
+          <div class="user-pill-plan">Free plan</div>
+        </div>
+        <button class="user-pill-download" aria-label="Download your data">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg>
+        </button>
+        <div class="user-pill-menu-wrap">
+          <button class="user-pill-toggle" aria-label="Account menu">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="user-pill-menu">
+            <a href="#" class="user-pill-logout">Log out</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="section" style="padding-bottom:30px;">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a> / <a href="subjects.html">Subjects</a> / Chemistry</div>
+    <div class="grid-2">
+      <div>
+        <span class="tag-pill">🧪 Chemistry</span>
+        <h1 style="font-size:38px;margin-top:16px;">Atoms, bonds, and reactions that finally make sense.</h1>
+        <p style="color:var(--muted);margin-top:16px;">From the periodic table to balancing equations and reaction rates, Guru shows the working, not just the final answer, so chemistry stops feeling like a code to memorise.</p>
+        <div class="hero-cta-row">
+          <a href="chat.html" class="btn btn-primary btn-lg">Ask a chemistry question →</a>
+        </div>
+      </div>
+      <div class="illo">
+        <svg width="100%" height="240" viewBox="0 0 400 240">
+          <circle cx="150" cy="120" r="18" style="fill:rgba(53,224,234,0.2);stroke:var(--cyan);stroke-width:2"/>
+          <circle cx="250" cy="120" r="14" style="fill:rgba(139,124,246,0.25);stroke:var(--violet);stroke-width:2"/>
+          <circle cx="220" cy="70" r="10" style="fill:rgba(53,224,234,0.2);stroke:var(--cyan);stroke-width:1.5"/>
+          <line x1="150" y1="120" x2="250" y2="120" style="stroke:var(--cyan);stroke-width:2"/>
+          <line x1="220" y1="70" x2="250" y2="120" style="stroke:var(--violet);stroke-width:2"/>
+          <circle cx="150" cy="120" r="4" style="fill:var(--cyan)"/>
+          <circle cx="250" cy="120" r="4" style="fill:var(--violet)"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="circuit-rule"></div></div>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head left">
+      <h2 style="font-size:26px;">Popular topics in Chemistry</h2>
+    </div>
+    <div class="grid-4">
+      <div class="card"><h3 style="font-size:16px;">Periodic table</h3><p>Groups, periods, and trends.</p></div>
+      <div class="card"><h3 style="font-size:16px;">Chemical bonding</h3><p>Ionic, covalent, and metallic bonds.</p></div>
+      <div class="card"><h3 style="font-size:16px;">Balancing equations</h3><p>Conservation of mass, step by step.</p></div>
+      <div class="card"><h3 style="font-size:16px;">Acids &amp; bases</h3><p>pH, neutralisation, and titrations.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="wrap" style="max-width:640px;">
+    <div class="form-card">
+      <h3 style="margin-bottom:6px;">Ask a Chemistry question now</h3>
+      <p style="color:var(--muted);font-size:14px;margin-bottom:20px;">Guru will answer instantly and can go deeper on any part you don't follow.</p>
+      <form action="chat.html" method="get">
+        <div class="field">
+          <label for="bio-q">Your question</label>
+          <textarea id="bio-q" name="q" placeholder="e.g. How do I balance C3H8 + O2 -> CO2 + H2O?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block btn-lg">Ask Guru →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <a href="index.html" class="brand">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" width="34" height="34">
+          <circle cx="24" cy="27" r="13" style="fill:#0e1424;stroke:var(--cyan);stroke-width:2"/>
+          <path d="M15 20 L24 14 L33 20 L24 24 Z" style="fill:var(--cyan)"/>
+        </svg>
+        <span class="brand-word" style="font-size:20px;">guru</span>
+      </a>
+      <p>An AI science tutor that explains biology, chemistry, physics, mathematics, geography and agriculture — one clear step at a time.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Subjects</h4>
+      <ul>
+        <li><a href="biology.html">Biology</a></li>
+        <li><a href="chemistry.html">Chemistry</a></li>
+        <li><a href="physics.html">Physics</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About Guru</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Account</h4>
+      <ul>
+        <li><a href="login.html">Log in</a></li>
+        <li><a href="signup.html">Create account</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 Guru AI Science Tutor. All rights reserved.</span>
+    <div class="legal-links"><a href="#">Privacy</a><a href="#">Terms</a></div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
